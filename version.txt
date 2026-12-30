@@ -1,3 +1,8 @@
-3
-https://raw.githubusercontent.com/ranashahza/grill-shutter-off/main/Grill_Shutter_Off_v3.exe
-17b4e4542cf0b4f2fe95b1a79a726862
+4
+https://raw.githubusercontent.com/ranashahza/grill-shutter-off/main/Grill_Shutter_Off_v4.exe
+447e2341de782e72432d2c83566cd31d
+- Grill Shutter Off v4
+- Hardware ID upgrade: Windows dobara karne se activation nahi tootegi
+- Ek hardware cheez (disk / board / network) badal jaye to bhi wohi key chalegi
+- Purani key chalegi, naya KeyGen nahi chahiye
+- Internet connection required
